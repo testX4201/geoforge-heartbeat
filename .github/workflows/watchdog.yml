@@ -1,0 +1,23 @@
+name: geoforge-heartbeat-watchdog
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # restart the heartbeat chain if it ever breaks (e.g. a run was cancelled)
+permissions:
+  actions: write
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Restart the chain if no link is active or queued
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(gh run list -R "$GITHUB_REPOSITORY" --workflow heartbeat.yml --limit 50 \
+                --json status -q '[.[] | select(.status == "in_progress" or .status == "queued" or .status == "waiting" or .status == "requested" or .status == "pending")] | length')
+          echo "active/queued heartbeat runs: $n"
+          if [ "$n" = "0" ]; then
+            gh workflow run heartbeat.yml -R "$GITHUB_REPOSITORY" --ref main
+            echo "chain was idle; dispatched a new link"
+          fi

@@ -8,7 +8,8 @@ while :; do
   start=$(date +%s)
   git pull -q --rebase origin main || true
   if [ -f STOP ]; then echo "STOP file present; not ticking"; exit 0; fi
-  timeout 1500 python3 heartbeat.py || echo "tick exited non-zero"
+  echo "tick $(date -u +%Y-%m-%dT%H:%M:%SZ) (console only; state.json/heartbeat.log are committed when they change)"
+  timeout 2400 python3 heartbeat.py || echo "tick exited non-zero"
   tail -n 2000 heartbeat.log > heartbeat.log.tmp && mv heartbeat.log.tmp heartbeat.log
   git add state.json heartbeat.log
   if ! git diff --cached --quiet; then

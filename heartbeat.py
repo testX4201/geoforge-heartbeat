@@ -185,6 +185,8 @@ def tick_slot(s, slot):
 
 def main():
     s = load()
+    if all(o.get("done") for o in s["slots"].values()):
+        return  # session over: idle silently so loop.sh commits nothing
     log(f"tick ({os.environ.get('GITHUB_ACTIONS') and 'github' or 'local'})")
     for slot in sorted(s["slots"]):
         if s["slots"][slot].get("done"):
