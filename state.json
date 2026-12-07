@@ -1,0 +1,67 @@
+{
+ "deadline": "2026-12-06T00:29:00+00:00",
+ "start": "2026-12-03T00:29:00+00:00",
+ "benchmark_file_ids": [
+  "01a2394d-1d7a-7000-9867-769ead800b80",
+  "01a2394d-1959-7000-bda0-65cfb0a3f19c",
+  "01a2394d-14a9-7000-a7d0-f2512fd2854c",
+  "01a2394d-0faf-7000-bc0f-535a15b1cf65",
+  "01a2394d-0b17-7000-8ff3-b2bb41d43bb8",
+  "01a2394d-0658-7000-a366-fd4903ce7074",
+  "01a2394d-018d-7000-a908-f6265ccad068",
+  "01a2394c-fce3-7000-a5d6-3e3b46716c6f",
+  "01a2394c-f880-7000-8e34-1879e7a900e0",
+  "01a2394c-f41a-7000-a560-3ceeded29ae0",
+  "01a2394c-ef03-7000-b27f-f86f4d624113",
+  "01a2394c-ea5b-7000-ba15-42ee7fae9c26",
+  "01a2394c-e51f-7000-8df9-2df86ccf3aea"
+ ],
+ "slots": {
+  "A": {
+   "run_id": "01a247b3-e528-78f6-b799-553964e279ad",
+   "history": [
+    "01a2394d-d770-79f1-a1b3-45411776f8d0",
+    "01a23977-9ec3-79e8-888c-e127552b2a0b",
+    "01a239c2-6f1e-7957-b051-5e4347a7fb83",
+    "01a23a02-8570-7daf-8a29-6689b1f69b58",
+    "01a23a28-428f-7eb5-a0dd-3ec3dd563b5f",
+    "01a23a4e-537e-74eb-bc06-27412d4297d2",
+    "01a23a72-9bdc-7d78-8b04-8646ec23110c",
+    "01a23a82-e28c-7ada-87b7-b4ce23bce2fc",
+    "01a23aae-73f3-726d-9c7c-97c7e4b8b903",
+    "01a23ad6-3697-714b-a4c1-841dda770934",
+    "01a23afe-ff63-7716-83eb-0fc8dc4c163e",
+    "01a23b27-d605-7d93-adc8-0002d7644a42",
+    "01a23b53-c5f6-7cfb-87f0-e3804e432299",
+    "01a23b83-ac4c-7799-8bff-b92dfb959a38",
+    "01a23bae-be2f-7ad4-9e49-dbb5e7b8ea7d",
+    "01a23bd9-ae28-71c2-af39-cb761cc8ac25",
+    "01a23bfe-bf1f-7982-9765-2bf0e1dda547",
+    "01a23c9f-e2ce-75c8-9430-27a9fbcfb457",
+    "01a23cd2-1e56-767b-b22f-21431744a442",
+    "01a23d00-359a-7959-8c44-09dbdd2637e3",
+    "01a23d2e-4d51-72c3-9a52-efefdbbd6bee",
+    "01a23d6d-49e8-74e7-9133-0427343c32a2",
+    "01a23eaf-85b8-7d26-a54d-e944f322d5f3",
+    "01a24017-a115-70de-a732-e34ae4a35fef",
+    "01a24071-580c-7270-8c79-5c1c1f211844",
+    "01a24342-d43d-79c0-892e-9a2cb80f275f",
+    "01a243d7-120c-7cb4-9af6-c6d9e4b18da7",
+    "01a24534-c613-7c01-90b8-4d26dd98828d",
+    "01a245c4-eb3a-7fcc-b59f-88835676dbba",
+    "01a24600-b24a-7339-9214-16033a1fe5fe",
+    "01a24687-a14e-74f7-b010-7c0c9dfcaedf"
+   ],
+   "focus_sent": true,
+   "quick_ends": 0,
+   "last_nudge_status": null,
+   "done": true
+  },
+  "B": {
+   "run_id": null,
+   "seed_run_id": "01a23a72-9bdc-7d78-8b04-8646ec23110c",
+   "done": true,
+   "note": "parked: needs more cash balance for a concurrent hold"
+  }
+ }
+}

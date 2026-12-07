@@ -1,0 +1,35 @@
+name: geoforge-heartbeat
+on:
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: "How long this link of the chain keeps ticking"
+        required: false
+        default: "345"
+  schedule:
+    - cron: "23 */2 * * *"   # backup kick in case the chain ever breaks; queues behind a running link
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: heartbeat
+  cancel-in-progress: false
+jobs:
+  loop:
+    runs-on: ubuntu-latest
+    timeout-minutes: 358
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tick every 10 minutes
+        env:
+          AGENTRUN_API_KEY: ${{ secrets.AGENTRUN_API_KEY }}
+          MINUTES: ${{ inputs.minutes || '345' }}
+        run: ./loop.sh
+      - name: Start the next link of the chain
+        if: ${{ success() || failure() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git pull -q origin main || true
+          if [ -f STOP ]; then echo "STOP file present; chain ends here"; exit 0; fi
+          gh workflow run heartbeat.yml -R "$GITHUB_REPOSITORY" --ref main
