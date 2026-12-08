@@ -309,3 +309,6 @@
 2026-12-08 12:58:57Z tick (github)
 2026-12-08 12:59:14Z [A] run 01a255aa-a824-7bf8-95b7-fe50c04f77ab status=completed/idle hours_left=71.4
 2026-12-08 12:59:34Z [A] follow-up -> 503 {"error": {"retry_after_ms": 6000, "code": "unavailable", "message": "This run has just finished and is still being wrapped up. Send the message again in a moment.", "retryable": true, "request_id": "
+2026-12-08 13:08:57Z tick (github)
+2026-12-08 13:09:21Z [A] run 01a255aa-a824-7bf8-95b7-fe50c04f77ab status=completed/idle hours_left=71.2
+2026-12-08 13:09:52Z [A] follow-up -> 503 {"error": {"retry_after_ms": 2000, "code": "unavailable", "message": "This run could not start: the computers this workspace can run could not be checked. Try again in a few minutes.", "retryable": tr
