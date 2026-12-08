@@ -1,6 +1,6 @@
 {
- "deadline": "2026-12-06T00:29:00+00:00",
- "start": "2026-12-03T00:29:00+00:00",
+ "deadline": "2026-12-11T12:21:00+00:00",
+ "start": "2026-12-08T12:21:00+00:00",
  "benchmark_file_ids": [
   "01a2394d-1d7a-7000-9867-769ead800b80",
   "01a2394d-1959-7000-bda0-65cfb0a3f19c",
@@ -18,7 +18,7 @@
  ],
  "slots": {
   "A": {
-   "run_id": "01a247b3-e528-78f6-b799-553964e279ad",
+   "run_id": null,
    "history": [
     "01a2394d-d770-79f1-a1b3-45411776f8d0",
     "01a23977-9ec3-79e8-888c-e127552b2a0b",
@@ -55,7 +55,8 @@
    "focus_sent": true,
    "quick_ends": 0,
    "last_nudge_status": null,
-   "done": true
+   "done": false,
+   "seed_run_id": "01a247b3-e528-78f6-b799-553964e279ad"
   },
   "B": {
    "run_id": null,

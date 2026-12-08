@@ -71,14 +71,24 @@ def hours_left(s):
     return (datetime.fromisoformat(s["deadline"]) - datetime.now(timezone.utc)).total_seconds() / 3600
 
 FOCUS = {
-    "A": ("You are worker A: work ONLY on Track A (conditional triangle geometry). A11 (OI line + Fermat point) is PAUSED and archived, "
-          "do NOT continue it. Work on candidate A12, the NEW configuration recorded in work/DEEP.md: a single triangle configuration built "
-          "by combining two ideas, not involving the OI line or the Fermat point, and not repeating anything in rejected.md. "
-          "DEPTH MODE: stay on A12 for the rest of the session; explore numerically, find natural conditional statements, then "
-          "SYNTHETIC proofs only (no coordinate/analytic/certificate proofs; bashing is only an adversarial test, and a statement a "
-          "routine bash kills must be repaired or replaced). Prefer statements whose objects are in the IMO syllabus, with no named "
-          "special points beyond O, I, H, G and the excenters. NUMERICS (Ryan): ordinary double precision only, 8 significant digits (tolerance ~1e-8) is enough; NEVER use mpmath / 50-300-digit high precision. Keep DEEP.md and work/candidates/A12-*/ current after every step "
-          "so the next run continues exactly where you are. Do not wrap up or write a final report before the deadline."),
+    "A": ("You are worker A: work ONLY on Track A (conditional triangle geometry). NEW 72-HOUR ROUND (Dec 8-11). "
+          "PHASE 1 (about the first 24 hours): RESUME A11 as a REFEREE/POLISH pass, not new exploration. Read work/A11 files, PAUSED.md and "
+          "FINAL_REPORT.md. (a) Referee line by line, as a hostile IMO coordinator, the synthetic proofs of: TX=TY implies T strictly inside the "
+          "incircle (S31); B,O,I,T concyclic implies angle A or C = 60 degrees (S37); 2BC < AB+AC; the 112.5-degree and sharp 13-13-22 cutoffs. "
+          "Fix every gap or mark the step false. (b) For the Fermat-free version of the 60-degree problem (equilateral ACE on the far side of AC, "
+          "circle BOI meets BE again at P, PA+PC=PE iff angle A or C = 60), give a synthetic argument for triangles with an angle of at least 120 degrees, "
+          "or state the hypothesis needed. (c) Try once more to close the last region of |B-C| < 45 degrees (90 < C < 109.47, A < B, C-B >= 45). "
+          "(d) Write clean contest-ready LaTeX (evan.sty) for the best one or two problems, stated WITHOUT the words Fermat point "
+          "(define T by angle ATB = angle BTC = 120 degrees, or by the equilateral-triangle/Ptolemy-equality trick), each with one full synthetic solution, "
+          "a difficulty estimate and a bash-resistance note. Put them in work/accepted/ only if they pass every gate. "
+          "PHASE 2 (the remaining time): start NEW triangle configurations (A13, A14, ...), one at a time in depth mode, each combining two ideas, not "
+          "involving the OI line or the Fermat point, and not repeating anything in rejected.md or the A12 notes. "
+          "Rules throughout: SYNTHETIC proofs only (no coordinate/analytic/certificate proofs; bashing is only an adversarial test, and a statement a "
+          "routine bash kills must be repaired or replaced). Prefer length/angle conditions, few circles, metric/angle over tangency. Prefer statements "
+          "whose objects are in the IMO syllabus, with no named special points beyond O, I, H, G and the excenters. NUMERICS (Ryan): ordinary double "
+          "precision only, 8 significant digits (tolerance ~1e-8) is enough; NEVER use mpmath / 50-300-digit high precision. Keep DEEP.md, STATUS.md "
+          "and the candidate folders current after every step so the next run continues exactly where you are. The session lasts 72 hours: do not wrap "
+          "up or write a final report before the deadline."),
     "B": "You are worker B of a parallel team: work ONLY on Track B (Andy vs Bob construction problems). Another worker handles Track A.",
     "C": "You are worker C of a parallel team: take the single most promising unresolved lead from either track and go deep on it for hours "
          "(full synthetic proof, hostile bash/cheese audit) before moving on. Workers A and B handle breadth.",
@@ -88,7 +98,7 @@ PEER_NOTE = ("Files under inputs/prior/peers/ (inside the archive: peers/) are o
 
 def nudge_text(s, slot):
     h = hours_left(s)
-    return (f"Heartbeat from Ryan's scheduler: about {h:.1f} hours of the 24-hour session remain and budget remains. "
+    return (f"Heartbeat from Ryan's scheduler: about {h:.1f} hours of the 72-hour session remain and budget remains. "
             f"Do not stop and do not wrap up or write a final report before the deadline. {FOCUS[slot]} Update work/STATUS.md, then continue with the next candidate, "
             "following your instructions. Keep work/FINAL_REPORT.md current.")
 
@@ -132,7 +142,7 @@ def start_run(s, slot, seed_run_id):
     st, up = call("POST", f"/files?path=prior/work.tar.gz", buf.getvalue(), ctype="application/octet-stream")
     prior_id = (up.get("file") or {}).get("file_id")
     ids = s["benchmark_file_ids"] + ([prior_id] if prior_id else [])
-    msg = ("Continue the day-long geometry session after an interruption. The previous work/ folder is in "
+    msg = ("Continue the 72-hour geometry session (it is NOT a one-day session; ignore any 24-hour limit in your instructions). The previous work/ folder is in "
            "inputs/prior/work.tar.gz: extract it first (mkdir -p work && tar xzf inputs/prior/work.tar.gz -C .), read STATUS.md, LOG.md, "
            "rejected.md and accepted/, then continue where it left off. " + PEER_NOTE + FOCUS[slot] + " "
            "Do NOT try to install LaTeX: the sandbox network blocks CTAN/TinyTeX/Tectonic bundles. Python (numpy/sympy/mpmath via pip, "
