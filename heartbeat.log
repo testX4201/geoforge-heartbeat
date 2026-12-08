@@ -306,3 +306,6 @@
 2026-12-08 12:39:52Z [A] start -> 202 {"run_id": "01a255aa-a824-7bf8-95b7-fe50c04f77ab", "agent_id": "01a2394d-ac02-7000-a25b-cd42f36a4e9e", "agent_version": 2, "sha": null, "status": "queued", "state": "working", "title": "Continue the 7
 2026-12-08 12:48:57Z tick (github)
 2026-12-08 12:49:08Z [A] run 01a255aa-a824-7bf8-95b7-fe50c04f77ab status=working/working hours_left=71.5
+2026-12-08 12:58:57Z tick (github)
+2026-12-08 12:59:14Z [A] run 01a255aa-a824-7bf8-95b7-fe50c04f77ab status=completed/idle hours_left=71.4
+2026-12-08 12:59:34Z [A] follow-up -> 503 {"error": {"retry_after_ms": 6000, "code": "unavailable", "message": "This run has just finished and is still being wrapped up. Send the message again in a moment.", "retryable": true, "request_id": "
