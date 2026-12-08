@@ -336,3 +336,6 @@
 2026-12-08 14:19:24Z [A] run 01a255aa-a824-7bf8-95b7-fe50c04f77ab status=completed/idle hours_left=70.0
 2026-12-08 14:19:40Z [A] follow-up -> 402 {"error": {"code": "insufficient_credits", "message": "This workspace's balance cannot cover this run. Ask a workspace admin to add funds.", "retryable": false, "request_id": "115de196-b87e-407c-ba0e-
 2026-12-08 14:21:34Z [A] restart -> 402 {"error": {"code": "insufficient_credits", "message": "This workspace's balance cannot cover this run. Ask a workspace admin to add funds.", "retryable": false, "request_id": "229ff04d-4646-4fd0-96e2-
+2026-12-08 14:28:57Z tick (github)
+2026-12-08 14:29:27Z [A] run 01a255aa-a824-7bf8-95b7-fe50c04f77ab status=completed/idle hours_left=69.9
+2026-12-08 14:29:34Z [A] follow-up -> 503 {"error": {"retry_after_ms": 5000, "code": "unavailable", "message": "AgentRun cloud cannot answer right now. Try again shortly.", "retryable": true, "request_id": "700679df-3b86-487f-abc3-0bec336a318
