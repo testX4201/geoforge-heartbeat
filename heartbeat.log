@@ -304,3 +304,5 @@
 2026-12-08 12:30:04Z [A] start -> 402 {"error": {"code": "insufficient_credits", "message": "This workspace's balance cannot cover this run. Ask a workspace admin to add funds.", "retryable": false, "request_id": "36b0598f-1f79-45b1-81d8-
 2026-12-08 12:38:57Z tick (github)
 2026-12-08 12:39:52Z [A] start -> 202 {"run_id": "01a255aa-a824-7bf8-95b7-fe50c04f77ab", "agent_id": "01a2394d-ac02-7000-a25b-cd42f36a4e9e", "agent_version": 2, "sha": null, "status": "queued", "state": "working", "title": "Continue the 7
+2026-12-08 12:48:57Z tick (github)
+2026-12-08 12:49:08Z [A] run 01a255aa-a824-7bf8-95b7-fe50c04f77ab status=working/working hours_left=71.5
