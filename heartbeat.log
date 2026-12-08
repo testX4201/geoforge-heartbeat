@@ -342,3 +342,6 @@
 2026-12-08 14:38:58Z tick (github)
 2026-12-08 14:39:16Z [A] run 01a255aa-a824-7bf8-95b7-fe50c04f77ab status=completed/idle hours_left=69.7
 2026-12-08 14:39:47Z [A] follow-up -> 503 {"error": {"code": "unavailable", "message": "AgentRun cloud cannot answer right now. Try again shortly.", "retryable": true, "request_id": "20bac740-f80a-43d2-be4c-9d21a5e50921"}}
+2026-12-08 14:48:57Z tick (github)
+2026-12-08 14:49:24Z [A] run 01a255aa-a824-7bf8-95b7-fe50c04f77ab status=completed/idle hours_left=69.5
+2026-12-08 14:49:50Z [A] follow-up -> 503 {"error": {"retry_after_ms": 2000, "code": "unavailable", "message": "This run could not start: the computers this workspace can run could not be checked. Try again in a few minutes.", "retryable": tr
