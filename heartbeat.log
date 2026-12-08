@@ -300,3 +300,5 @@
 2026-12-07 11:16:10Z tick (local)
 2026-12-07 11:21:22Z tick (github)
 2026-12-07 11:21:35Z tick (github)
+2026-12-08 12:28:57Z tick (github)
+2026-12-08 12:30:04Z [A] start -> 402 {"error": {"code": "insufficient_credits", "message": "This workspace's balance cannot cover this run. Ask a workspace admin to add funds.", "retryable": false, "request_id": "36b0598f-1f79-45b1-81d8-
