@@ -345,3 +345,7 @@
 2026-12-08 14:48:57Z tick (github)
 2026-12-08 14:49:24Z [A] run 01a255aa-a824-7bf8-95b7-fe50c04f77ab status=completed/idle hours_left=69.5
 2026-12-08 14:49:50Z [A] follow-up -> 503 {"error": {"retry_after_ms": 2000, "code": "unavailable", "message": "This run could not start: the computers this workspace can run could not be checked. Try again in a few minutes.", "retryable": tr
+2026-12-08 14:58:57Z tick (github)
+2026-12-08 14:59:01Z [A] run 01a255aa-a824-7bf8-95b7-fe50c04f77ab status=completed/idle hours_left=69.4
+2026-12-08 14:59:02Z [A] follow-up -> 402 {"error": {"code": "insufficient_credits", "message": "This workspace's balance cannot cover this run. Ask a workspace admin to add funds.", "retryable": false, "request_id": "ad6c875d-eb24-43a2-9895-
+2026-12-08 14:59:19Z [A] restart -> 202 {"run_id": "01a2562a-874e-7044-bce3-5da146798862", "agent_id": "01a2394d-ac02-7000-a25b-cd42f36a4e9e", "agent_version": 2, "sha": null, "status": "queued", "state": "working", "title": "Continue the 7
