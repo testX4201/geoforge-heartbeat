@@ -312,3 +312,7 @@
 2026-12-08 13:08:57Z tick (github)
 2026-12-08 13:09:21Z [A] run 01a255aa-a824-7bf8-95b7-fe50c04f77ab status=completed/idle hours_left=71.2
 2026-12-08 13:09:52Z [A] follow-up -> 503 {"error": {"retry_after_ms": 2000, "code": "unavailable", "message": "This run could not start: the computers this workspace can run could not be checked. Try again in a few minutes.", "retryable": tr
+2026-12-08 13:18:58Z tick (github)
+2026-12-08 13:19:11Z [A] run 01a255aa-a824-7bf8-95b7-fe50c04f77ab status=completed/idle hours_left=71.0
+2026-12-08 13:19:34Z [A] follow-up -> 402 {"error": {"code": "insufficient_credits", "message": "This workspace's balance cannot cover this run. Ask a workspace admin to add funds.", "retryable": false, "request_id": "3cba2dc3-f7b7-4429-a69c-
+2026-12-08 13:21:33Z [A] restart -> 503 {"error": {"code": "unavailable", "message": "AgentRun's server can't be reached right now (ReadTimeout). Try again in a moment.", "retryable": true, "request_id": "3cb10424-d54c-468c-9585-eba4c243469
