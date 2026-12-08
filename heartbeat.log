@@ -410,3 +410,7 @@
 2026-12-08 17:59:22Z [A] run 01a256bd-3dfc-7327-a7fe-4499ab9189dc status=completed/idle hours_left=66.4
 2026-12-08 17:59:23Z [A] follow-up -> 402 {"error": {"code": "insufficient_credits", "message": "This workspace's balance cannot cover this run. Ask a workspace admin to add funds.", "retryable": false, "request_id": "d7c7f43d-7b62-4694-9286-
 2026-12-08 17:59:32Z [A] restart -> 402 {"error": {"code": "insufficient_credits", "message": "This workspace's balance cannot cover this run. Ask a workspace admin to add funds.", "retryable": false, "request_id": "97fb56c6-99b2-4b59-948e-
+2026-12-08 18:09:22Z tick (github)
+2026-12-08 18:09:23Z [A] run 01a256bd-3dfc-7327-a7fe-4499ab9189dc status=completed/idle hours_left=66.2
+2026-12-08 18:09:24Z [A] follow-up -> 402 {"error": {"code": "insufficient_credits", "message": "This workspace's balance cannot cover this run. Ask a workspace admin to add funds.", "retryable": false, "request_id": "b49da015-252c-453a-a869-
+2026-12-08 18:09:34Z [A] restart -> 202 {"run_id": "01a256d8-b86f-7b97-ad77-70a02e613706", "agent_id": "01a2394d-ac02-7000-a25b-cd42f36a4e9e", "agent_version": 2, "sha": null, "status": "queued", "state": "working", "title": "Continue the 7
