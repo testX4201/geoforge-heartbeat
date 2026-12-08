@@ -328,3 +328,7 @@
 2026-12-08 13:58:58Z tick (github)
 2026-12-08 13:59:16Z [A] run 01a255aa-a824-7bf8-95b7-fe50c04f77ab status=completed/idle hours_left=70.4
 2026-12-08 13:59:39Z [A] follow-up -> 503 {"error": {"retry_after_ms": 2000, "code": "unavailable", "message": "This run could not start: the computers this workspace can run could not be checked. Try again in a few minutes.", "retryable": tr
+2026-12-08 14:08:58Z tick (github)
+2026-12-08 14:09:12Z [A] run 01a255aa-a824-7bf8-95b7-fe50c04f77ab status=completed/idle hours_left=70.2
+2026-12-08 14:09:36Z [A] follow-up -> 402 {"error": {"code": "insufficient_credits", "message": "This workspace's balance cannot cover this run. Ask a workspace admin to add funds.", "retryable": false, "request_id": "962e9e78-7131-4167-9b48-
+2026-12-08 14:11:12Z [A] restart -> 402 {"error": {"code": "insufficient_credits", "message": "This workspace's balance cannot cover this run. Ask a workspace admin to add funds.", "retryable": false, "request_id": "625416bb-efe6-47cc-8fe9-
