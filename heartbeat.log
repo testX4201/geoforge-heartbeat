@@ -319,3 +319,6 @@
 2026-12-08 13:28:58Z tick (github)
 2026-12-08 13:29:08Z [A] run 01a255aa-a824-7bf8-95b7-fe50c04f77ab status=completed/idle hours_left=70.9
 2026-12-08 13:29:30Z [A] follow-up -> 503 {"error": {"retry_after_ms": 2000, "code": "unavailable", "message": "This run could not start: the computers this workspace can run could not be checked. Try again in a few minutes.", "retryable": tr
+2026-12-08 13:38:58Z tick (github)
+2026-12-08 13:39:12Z [A] run 01a255aa-a824-7bf8-95b7-fe50c04f77ab status=completed/idle hours_left=70.7
+2026-12-08 13:39:25Z [A] follow-up -> 503 {"error": {"retry_after_ms": 2000, "code": "unavailable", "message": "This run could not start: the computers this workspace can run could not be checked. Try again in a few minutes.", "retryable": tr
