@@ -691,3 +691,7 @@
 2026-12-09 07:51:04Z [A] restart -> 202 {"run_id": "01a259c8-d0d8-7f6c-92d9-98c0b63c9941", "agent_id": "01a2394d-ac02-7000-a25b-cd42f36a4e9e", "agent_version": 2, "sha": null, "status": "queued", "state": "working", "title": "Continue the 7
 2026-12-09 08:00:34Z tick (github)
 2026-12-09 08:00:35Z [A] run 01a259c8-d0d8-7f6c-92d9-98c0b63c9941 status=working/working hours_left=52.3
+2026-12-09 08:10:35Z tick (github)
+2026-12-09 08:10:35Z [A] run 01a259c8-d0d8-7f6c-92d9-98c0b63c9941 status=completed/idle hours_left=52.2
+2026-12-09 08:10:36Z [A] follow-up -> 402 {"error": {"next_action": {"type": "person", "url": "https://console.agentrun.ai/auto-topup?amount=25&team=T3MwEIUwX0WU3zdwpJ9rcGnwOIkA", "description": "Turn on auto top-up of $25 or more for this wo
+2026-12-09 08:11:00Z [A] restart -> 402 {"error": {"next_action": {"type": "person", "url": "https://console.agentrun.ai/auto-topup?amount=25&team=T3MwEIUwX0WU3zdwpJ9rcGnwOIkA", "description": "Turn on auto top-up of $25 or more for this wo
