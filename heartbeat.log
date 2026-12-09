@@ -611,3 +611,6 @@
 2026-12-09 04:00:36Z [A] run 01a258da-c6a0-723c-a8bc-78e59f5df488 status=completed/idle hours_left=56.3
 2026-12-09 04:00:38Z [A] follow-up -> 402 {"error": {"code": "insufficient_credits", "message": "This workspace's balance cannot cover this run. Ask a workspace admin to add funds.", "retryable": false, "request_id": "7817f545-418a-475c-aa81-
 2026-12-09 04:01:06Z [A] restart -> 202 {"run_id": "01a258f6-48a5-7c27-8aaf-16e0019e290a", "agent_id": "01a2394d-ac02-7000-a25b-cd42f36a4e9e", "agent_version": 2, "sha": null, "status": "queued", "state": "working", "title": "Continue the 7
+2026-12-09 04:10:35Z tick (github)
+2026-12-09 04:10:36Z [A] run 01a258f6-48a5-7c27-8aaf-16e0019e290a status=failed/idle hours_left=56.2
+2026-12-09 04:11:04Z [A] restart -> 402 {"error": {"code": "insufficient_credits", "message": "This run needs Daytona (Compute), and this workspace has nothing left to pay for it. Add funds.", "retryable": false, "request_id": "67a14667-3a1
