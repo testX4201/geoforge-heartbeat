@@ -105,7 +105,7 @@
    ],
    "focus_sent": true,
    "quick_ends": 0,
-   "last_nudge_status": null,
+   "last_nudge_status": "err503",
    "done": false,
    "seed_run_id": "01a247b3-e528-78f6-b799-553964e279ad"
   },
