@@ -725,3 +725,7 @@
 2026-12-09 09:41:14Z [A] run 01a25a24-fbdc-7716-9676-da7a5e899d68 status=working/working hours_left=50.7
 2026-12-09 09:51:13Z tick (github)
 2026-12-09 09:51:14Z [A] run 01a25a24-fbdc-7716-9676-da7a5e899d68 status=working/working hours_left=50.5
+2026-12-09 10:01:13Z tick (github)
+2026-12-09 10:01:14Z [A] run 01a25a24-fbdc-7716-9676-da7a5e899d68 status=completed/idle hours_left=50.3
+2026-12-09 10:01:16Z [A] follow-up -> 402 {"error": {"next_action": {"type": "person", "url": "https://console.agentrun.ai/auto-topup?amount=25&team=T3MwEIUwX0WU3zdwpJ9rcGnwOIkA", "description": "Turn on auto top-up of $25 or more for this wo
+2026-12-09 10:01:44Z [A] restart -> 402 {"error": {"next_action": {"type": "person", "url": "https://console.agentrun.ai/auto-topup?amount=25&team=T3MwEIUwX0WU3zdwpJ9rcGnwOIkA", "description": "Turn on auto top-up of $25 or more for this wo
