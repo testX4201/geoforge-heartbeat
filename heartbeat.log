@@ -607,3 +607,7 @@
 2026-12-09 03:50:34Z tick (github)
 2026-12-09 03:50:35Z [A] run 01a258da-c6a0-723c-a8bc-78e59f5df488 status=completed/idle hours_left=56.5
 2026-12-09 03:50:37Z [A] follow-up -> 503 {"error": {"retry_after_ms": 145000, "code": "unavailable", "message": "This run's last turn is still being settled, and until it is, too little of the run's cap is free for another turn. Send the mes
+2026-12-09 04:00:35Z tick (github)
+2026-12-09 04:00:36Z [A] run 01a258da-c6a0-723c-a8bc-78e59f5df488 status=completed/idle hours_left=56.3
+2026-12-09 04:00:38Z [A] follow-up -> 402 {"error": {"code": "insufficient_credits", "message": "This workspace's balance cannot cover this run. Ask a workspace admin to add funds.", "retryable": false, "request_id": "7817f545-418a-475c-aa81-
+2026-12-09 04:01:06Z [A] restart -> 202 {"run_id": "01a258f6-48a5-7c27-8aaf-16e0019e290a", "agent_id": "01a2394d-ac02-7000-a25b-cd42f36a4e9e", "agent_version": 2, "sha": null, "status": "queued", "state": "working", "title": "Continue the 7
