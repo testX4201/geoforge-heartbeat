@@ -759,3 +759,6 @@
 2026-12-09 11:51:14Z tick (github)
 2026-12-09 11:51:14Z [A] run 01a25a80-8def-7a27-9335-f67cca2ebc36 status=completed/idle hours_left=48.5
 2026-12-09 11:51:16Z [A] follow-up -> 503 {"error": {"retry_after_ms": 1358000, "code": "unavailable", "message": "This run's last turn is still being settled, and until it is, too little of the run's cap is free for another turn. Send the me
+2026-12-09 12:01:13Z tick (github)
+2026-12-09 12:01:14Z [A] run 01a25a80-8def-7a27-9335-f67cca2ebc36 status=completed/idle hours_left=48.3
+2026-12-09 12:01:15Z [A] follow-up -> 503 {"error": {"retry_after_ms": 760000, "code": "unavailable", "message": "This run's last turn is still being settled, and until it is, too little of the run's cap is free for another turn. Send the mes
