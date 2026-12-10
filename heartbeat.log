@@ -1112,3 +1112,6 @@
 2026-12-10 12:33:17Z [A] restart -> 402 {"error": {"next_action": {"type": "person", "url": "https://console.agentrun.ai/auto-topup?amount=25&team=T3MwEIUwX0WU3zdwpJ9rcGnwOIkA", "description": "Turn on auto top-up of $25 or more for this wo
 2026-12-10 12:42:43Z tick (github)
 2026-12-10 12:43:14Z [A] GET run 01a25ad2-f432-7f33-b833-9b0d1d06d1dc -> 503 {"error": {"code": "unavailable", "message": "AgentRun cloud cannot answer right now. Try again shortly.", "retryable": true, "request_id": "4b326234-c80b-4916-a91b-e49f7df92842"}}
+2026-12-10 12:52:44Z tick (github)
+2026-12-10 12:52:45Z [A] run 01a25ad2-f432-7f33-b833-9b0d1d06d1dc status=cancelled/idle hours_left=23.5
+2026-12-10 12:53:18Z [A] restart -> 402 {"error": {"next_action": {"type": "person", "url": "https://console.agentrun.ai/auto-topup?amount=25&team=T3MwEIUwX0WU3zdwpJ9rcGnwOIkA", "description": "Turn on auto top-up of $25 or more for this wo
