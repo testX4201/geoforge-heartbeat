@@ -1056,3 +1056,6 @@
 2026-12-10 09:32:43Z tick (github)
 2026-12-10 09:32:43Z [A] run 01a25ad2-f432-7f33-b833-9b0d1d06d1dc status=cancelled/idle hours_left=26.8
 2026-12-10 09:33:16Z [A] restart -> 402 {"error": {"next_action": {"type": "person", "url": "https://console.agentrun.ai/auto-topup?amount=25&team=T3MwEIUwX0WU3zdwpJ9rcGnwOIkA", "description": "Turn on auto top-up of $25 or more for this wo
+2026-12-10 09:42:42Z tick (github)
+2026-12-10 09:42:42Z [A] run 01a25ad2-f432-7f33-b833-9b0d1d06d1dc status=cancelled/idle hours_left=26.6
+2026-12-10 09:43:15Z [A] restart -> 402 {"error": {"next_action": {"type": "person", "url": "https://console.agentrun.ai/auto-topup?amount=25&team=T3MwEIUwX0WU3zdwpJ9rcGnwOIkA", "description": "Turn on auto top-up of $25 or more for this wo
