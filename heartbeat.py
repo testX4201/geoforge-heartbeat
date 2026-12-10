@@ -144,7 +144,7 @@ def start_run(s, slot, seed_run_id):
     ids = s["benchmark_file_ids"] + ([prior_id] if prior_id else [])
     msg = ("Continue the 72-hour geometry session (it is NOT a one-day session; ignore any 24-hour limit in your instructions). The previous work/ folder is in "
            "inputs/prior/work.tar.gz: extract it first (mkdir -p work && tar xzf inputs/prior/work.tar.gz -C .), read STATUS.md, LOG.md, "
-           "rejected.md and accepted/, then continue where it left off. " + PEER_NOTE + FOCUS[slot] + " "
+           "rejected.md and accepted/, then continue where it left off. ALSO extract inputs/prior/restore-a11.tar.gz (tar xzf inputs/prior/restore-a11.tar.gz -C work): work/restore/ holds the ORIGINAL Dec 4-6 A11 write-ups (S31-incircle-main.tex + S31-README.md with the exact TX=TY premise, S37, S46, S23, S25-S26, A11-PAUSED.md, rejected.md, FINAL_REPORT.md) and the A12 write-ups; they were lost from the handover chain, so treat them as authoritative inputs. " + PEER_NOTE + FOCUS[slot] + " "
            "Do NOT try to install LaTeX: the sandbox network blocks CTAN/TinyTeX/Tectonic bundles. Python (numpy/sympy/mpmath via pip, "
            "installed outside work/) is enough; write .tex source only. Avoid long-running find/grep over large trees; "
            f"run anything slow with bash_background. About {hours_left(s):.1f} hours remain.")
